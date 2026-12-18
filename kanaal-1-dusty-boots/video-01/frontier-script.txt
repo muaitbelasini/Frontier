@@ -38,7 +38,7 @@ He walked to Clara's window, because hers was the only one without a line.
 
 "Good morning, ma'am," he said. His voice was low and dry, but every word was clear. "My name is Elias. I'd like to speak with Mr. Crane, if he has a moment. I believe he's expecting someone at ten."
 
-Clara glanced at the appointment book. There was a single name written under ten o'clock, in Crane's own hand: *Mr. E. Whitmore — Pacific line — IMPORTANT.*
+Clara glanced at the appointment book. There was a single name written under ten o'clock, in Crane's own hand: Mr. E. Whitmore — Pacific line — IMPORTANT.
 
 "Are you with Mr. Whitmore's party, sir?" she asked.
 
@@ -182,7 +182,7 @@ They met in the back room of the telegraph office. Reed listened to everything. 
 
 "Then he'll say it out loud," Elias said. "Tomorrow is Friday. He'll be expecting a beaten widow. I'll give him something better."
 
-That afternoon, Silas Crane received a telegram. It said that Mr. E. Whitmore of the Whitmore & Pacific Railroad would call at the First Territorial Bank at ten o'clock Friday morning, *alone*, to discuss the railroad's deposits. The Whitmore & Pacific was the reason the bank existed at all. Its payroll, its freight money, and its land sales made up nearly three-quarters of every dollar in Crane's vault.
+That afternoon, Silas Crane received a telegram. It said that Mr. E. Whitmore of the Whitmore & Pacific Railroad would call at the First Territorial Bank at ten o'clock Friday morning, alone, to discuss the railroad's deposits. The Whitmore & Pacific was the reason the bank existed at all. Its payroll, its freight money, and its land sales made up nearly three-quarters of every dollar in Crane's vault.
 
 Crane read the telegram twice. Then he poured himself a whiskey and smiled.
 
@@ -196,7 +196,7 @@ Crane stood behind the counter in his best suit, a rose in his lapel, watching t
 
 "I have a ten o'clock with you, Mr. Crane," Elias said. "I booked it myself. Under my own name."
 
-He laid a card on the counter. It was engraved in deep blue ink: *ELIAS WHITMORE. President, Whitmore & Pacific Railroad.*
+He laid a card on the counter. It was engraved in deep blue ink: ELIAS WHITMORE. President, Whitmore & Pacific Railroad.
 
 The whole bank went silent.
 
@@ -226,7 +226,7 @@ When the door closed, Elias turned to Clara.
 
 Clara stared at him. "Mr. Whitmore, I can't —"
 
-"You balanced Tuesday twice," he said. "I checked." He took a folded paper from his duster and placed it in her hands. It was the note on her ranch. Across the bottom, in fresh ink, were two words: *PAID IN FULL.*
+"You balanced Tuesday twice," he said. "I checked." He took a folded paper from his duster and placed it in her hands. It was the note on her ranch. Across the bottom, in fresh ink, were two words: PAID IN FULL.
 
 "I can't accept charity," she whispered.
 
