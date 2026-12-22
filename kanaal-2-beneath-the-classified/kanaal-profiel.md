@@ -45,3 +45,18 @@ Visuals are made with the help of AI and are illustrative reconstructions, not r
 - **Stijl:** een documentaire-stijl met kaarten, tijdlijnen en graphics, of een realistische AI-beeldstijl. Gebruik geen YouTube-footage.
 - **Stem:** een diepe, rustige Amerikaanse mannenstem in documentairestijl. Kies een andere stem dan Declan Sage, zodat de kanalen niet op elkaar lijken.
 - **Lengte:** Set by script (~17 min) · **Kwaliteit:** High · **Taal:** English
+
+## Scriptformule (geanalyseerd uit hun transcripten)
+
+Uit Colossal Feats "Life Inside the World's Biggest Passenger Plane" (4M views) en Steel Dossier "Israel Told America This Was a Textile Plant" (1,9M views):
+
+1. **Eerste 2 seconden:** een korte, nieuwsgierigmakende zin van maximaal 6 woorden ("This mountain is hiding a city.")
+2. **Daarna:** een verrassend detail en een tegenstelling (veren in plaats van beton), plus een dramatisch moment dat we later uitwerken (1979)
+3. **Belofte:** "In this video we… And at the very end, we'll answer…" (Colossal), en "what the record says, and where it stops" (Steel Dossier)
+4. **Tijdlijn in de jij-vorm:** "Your shift starts…", een dienst van begin tot eind (Colossal)
+5. **"Verdiepingen" als hoofdstukken:** "And that's the first floor of this story" (Steel Dossier)
+6. **Getallen vergelijken met dingen die je kent:** Empire State Building, schoolbus, vleugelpiano (Colossal)
+7. **Bronnen hardop benoemen:** "Most sources say… some say…", "we could not confirm" (Steel Dossier)
+8. **Kijkers vasthouden halverwege:** "If you've made it this far…" en abonneren (Steel Dossier)
+9. **Terugkoppeling:** "Which brings us back to the question we started with" en het antwoord (Colossal)
+10. **Slot:** een vraag aan de kijker en de volgende "file"
