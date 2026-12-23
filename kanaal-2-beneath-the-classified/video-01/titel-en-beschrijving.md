@@ -19,29 +19,27 @@ Life Inside Cheyenne Mountain: 15 Buildings on Steel Springs, 2,000 Feet Undergr
 ## Beschrijving
 
 ```
-Two thousand feet beneath a Colorado mountain, behind blast doors that weigh around 25 tons, there is a small city built to keep working through a nuclear war. Fifteen buildings standing on more than a thousand giant steel springs. Its own power, its own water, a gym, a chapel, a clinic — and the command center that, in November 1979, briefly believed the Soviet Union had launched an all-out attack.
+This mountain is hiding a city.
 
-In this file, we go inside Cheyenne Mountain: how it was built, how it was designed to survive, what daily life is like for the people who work there, and why it still matters today.
+Two thousand feet beneath a mountain in Colorado, behind steel blast doors that weigh around 25 tons each, there is a small city that was built to keep working through the worst day in history. Fifteen buildings standing on more than a thousand giant steel springs. Its own power plant, its own water, a gym, a chapel and a clinic. And in November 1979, the people inside it watched their screens show a Soviet missile attack that was not there.
+
+In this video, we work one full shift inside Cheyenne Mountain:
+▸ How the complex was carved out of solid granite in the 1960s
+▸ The blast doors and the giant springs that let the buildings sway
+▸ How the mountain makes its own power, water and clean air
+▸ Daily life for the people who work deep inside
+▸ The 1979 false alarm, and what it revealed
+▸ What Cheyenne Mountain does today
+▸ What would really happen if the doors closed for real
 
 📂 Which secret base should we open next? Tell us in the comments.
 🔔 Subscribe to Beneath the Classified for a new file every week.
 
-SOURCES
-- U.S. Space Force, Beyond the Blast Doors: 50 Years Later — https://www.petersonschriever.spaceforce.mil/Newsroom/News/Display/Article/733431/beyond-the-blast-doors-50-years-later-cheyenne-mountain-remains-the-dragon-that/
-- Air & Space Forces Magazine, Fifty Years of Mission in the Mountain — https://www.airandspaceforces.com/article/fifty-years-of-mission-in-the-mountain/
-- Airman Magazine, Beyond the Blast Doors — https://airmanmagazine.af.mil/Features/Display/Article/2592386/beyond-the-blast-doors
-- U.S. Northern Command, Cheyenne Mountain — https://www.northcom.mil/CheyenneMountain
-- NORAD fact sheet — https://www.norad.mil/Newsroom/Fact-Sheets/Article-View/Article/578775
-- EPA permit statement of basis, Cheyenne Mountain — https://www.epa.gov/sites/production/files/2017-02/documents/co-0034762-cheyenne-mountain-final-sob.pdf
-- Military.com, Does the Cold War Bunker Inside Cheyenne Mountain Have a Modern-Day Use? — https://365.military.com/daily-news/2025/01/03/does-cold-war-bunker-inside-colorados-cheyenne-mountain-have-modern-day-military-use.html
-- U.S. State Department, Memorandum From Secretary of Defense Brown to President Carter (1979) — https://history.state.gov/historicaldocuments/frus1977-80v04/d167
-- National Security Archive, The 3 A.M. Phone Call — https://nsarchive2.gwu.edu/nukevault/ebb371/
-- PBS NOVA, False Alarms in the Nuclear Age — https://www.pbs.org/wgbh/nova/article/nuclear-false-alarms
+Sources: this video is researched from official U.S. Space Force, NORAD and U.S. Northern Command publications, Air & Space Forces Magazine, Airman Magazine, an EPA permit document, the U.S. State Department's historical records, the National Security Archive and PBS NOVA. Some figures, such as the weight of the blast doors and the number of staff, differ between sources; we use the commonly reported numbers and say where they vary.
 
-Some figures (blast door weight, reservoir size, staff numbers) differ between sources; we use the commonly reported numbers and note where they vary.
 Visuals are made with the help of AI and are illustrative reconstructions, not real footage of restricted areas.
 
-#cheyennemountain #norad #coldwar #secretbase #bunker
+#cheyennemountain #norad #coldwar
 ```
 
 ## Tags
