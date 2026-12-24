@@ -34,3 +34,29 @@ The Lawyer Lied About the French Letter to Steal the Old Cowboy's Ranch — Then
 ## Lengte
 
 2.945 woorden, ongeveer 20 minuten.
+
+## Beschrijving
+
+```
+Montana, 1888. In a crowded general store, a smooth-talking lawyer read a French letter out loud and told a dusty old cowboy he owed a bank four thousand dollars — and that his ranch would be gone by Friday. "But don't worry," the lawyer smiled. "I'll buy it from you for five hundred."
+
+The whole store laughed. Nobody noticed the poor widow standing by the door with a basket of laundry on her hip. A widow who, secretly, could read every word of that letter.
+
+What she read out loud that morning changed the whole town. Because the lawyer was lying. And the old man in the patched coat was not who anyone thought he was.
+
+A heartwarming Old West story about honesty, courage, and what happens when someone finally tells the truth.
+
+☕ Grab a cup of coffee and settle in.
+📍 Tell us in the comments where you're listening from — we read every one!
+🤠 Subscribe for new Old West stories every week.
+
+All stories are fictional and created for entertainment. Visuals and narration are made with the help of AI.
+
+#oldweststories #westernstories #cowboystories
+```
+
+## Tags
+
+```
+old west stories, western stories, cowboy story, poor widow story, millionaire cowboy, wild west audiobook, frontier stories, bedtime stories for adults, heartwarming stories, honesty story, montana cowboy story, hidden millionaire
+```
