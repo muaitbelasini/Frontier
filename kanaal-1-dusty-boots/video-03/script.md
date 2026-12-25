@@ -5,13 +5,13 @@ Gebaseerd op Brave Old West, "I Can Read the Letter for You," Poor Widow Told Mi
 ## Titel
 
 ```
-"I Can Read French," the Poor Widow Whispered — The Lawyer Lied About the Old Cowboy's Letter Until She Read It Out Loud
+The Lawyer Lied About the Old Cowboy's French Letter — Then a Poor Widow Read It Out Loud
 ```
 
 Alternatief:
 
 ```
-The Lawyer Lied About the French Letter to Steal the Old Cowboy's Ranch — Then a Poor Widow Read It Out Loud
+"I Can Read French," the Poor Widow Said — The Lawyer Lied About the Old Cowboy's Letter
 ```
 
 ## Personages (voor Frontier → Character)
